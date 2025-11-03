@@ -33,6 +33,7 @@ while(count <= 60 && KeepRunning.Equals("y"))
         Console.WriteLine("If no, type n");
         KeepRunning = Console.ReadLine();
         count = 0;
+
     }
 }
 Console.WriteLine("");
